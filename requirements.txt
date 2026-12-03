@@ -18,6 +18,9 @@ pillow==13.0.0
 
 seqeval==1.2.2
 
+# SBERD для нечеткого поиска
+sentence-transformers==6.3.0
+
 --extra-index-url https://download.pytorch.org/whl/cu118
 torch==2.7.1+cu118
 torchvision==0.22.1+cu118
