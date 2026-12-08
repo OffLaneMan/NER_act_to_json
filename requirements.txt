@@ -16,6 +16,8 @@ networkx==3.7
 sympy==1.14.0
 pillow==13.0.0
 
+matplotlib==3.11.2
+
 seqeval==1.2.2
 
 # SBERD для нечеткого поиска
